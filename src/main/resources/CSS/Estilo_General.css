@@ -1,0 +1,175 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 7 dic 2026, 19:31:30
+    Author     : Silve
+*/
+
+
+/* ---------- Colores base (variables) ----------
+   En JavaFX se definen en .root y se reutilizan en todo el CSS. */
+.root {
+    -color-fondo:        #eef0ea;   /* fondo general, gris salvia claro */
+    -color-superficie:   #ffffff;   /* tarjetas y paneles */
+    -color-tinta:        #1e2b2a;   /* texto principal */
+    -color-tinta-suave:  #5b6a67;   /* texto secundario */
+    -color-borde:        #c9d1c6;
+    -color-primario:     #2f5d50;   /* verde mezquite */
+    -color-primario-hov: #264d42;
+    -color-primario-prs: #1c3a32;
+    -color-error:        #9c3d2e;
+
+    -fx-background-color: -color-fondo;
+    -fx-font-family: "Segoe UI", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: -color-tinta;
+
+    /* Color del foco (anillo al navegar con teclado) */
+    -fx-focus-color: -color-primario;
+    -fx-faint-focus-color: transparent;
+}
+
+/* ---------- Paneles ---------- */
+
+/* Panel principal de cada pantalla (BorderPane, VBox, etc.) */
+.panel-principal {
+    -fx-background-color: -color-fondo;
+    -fx-padding: 24;
+}
+
+/* Tarjeta: contenedor blanco con borde sutil */
+.tarjeta {
+    -fx-background-color: -color-superficie;
+    -fx-background-radius: 10;
+    -fx-border-color: -color-borde;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+    -fx-padding: 20;
+    -fx-spacing: 12;
+    -fx-effect: dropshadow(gaussian, rgba(30, 43, 42, 0.08), 12, 0, 0, 2);
+}
+
+/* Barra superior */
+.barra-superior {
+    -fx-background-color: -color-primario;
+    -fx-padding: 12 20;
+    -fx-alignment: center-left;
+}
+
+/* ---------- Etiquetas (Label) ---------- */
+
+.label {
+    -fx-text-fill: -color-tinta;
+}
+
+.titulo {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-tinta;
+}
+
+.subtitulo {
+    -fx-font-size: 16px;
+    -fx-text-fill: -color-tinta-suave;
+}
+
+.titulo-barra {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+/* Etiqueta que acompaña a un campo de texto */
+.etiqueta-campo {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-tinta-suave;
+}
+
+/* Mensaje de error (ej. "Contraseña incorrecta") */
+.mensaje-error {
+    -fx-text-fill: -color-error;
+    -fx-font-size: 13px;
+}
+
+/* ---------- Campos de texto ---------- */
+
+.text-field,
+.password-field {
+    -fx-background-color: -color-superficie;
+    -fx-background-radius: 6;
+    -fx-border-color: -color-borde;
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+    -fx-padding: 9 12;
+    -fx-text-fill: -color-tinta;
+    -fx-prompt-text-fill: #9aa5a2;
+}
+
+.text-field:focused,
+.password-field:focused {
+    -fx-border-color: -color-primario;
+    -fx-border-width: 2;
+    -fx-padding: 8 11;              /* compensa el borde más grueso */
+}
+
+/* Se activa con: campo.getStyleClass().add("campo-invalido"); */
+.campo-invalido,
+.campo-invalido:focused {
+    -fx-border-color: -color-error;
+}
+
+/* ---------- Botones ---------- */
+
+.button {
+    -fx-background-radius: 6;
+    -fx-padding: 9 18;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+/* Botón principal (acción más importante de la pantalla) */
+.boton-primario {
+    -fx-background-color: -color-primario;
+    -fx-text-fill: white;
+}
+
+.boton-primario:hover {
+    -fx-background-color: -color-primario-hov;
+}
+
+.boton-primario:pressed {
+    -fx-background-color: -color-primario-prs;
+}
+
+/* Botón secundario (contorno) */
+.boton-secundario {
+    -fx-background-color: transparent;
+    -fx-border-color: -color-primario;
+    -fx-border-radius: 6;
+    -fx-text-fill: -color-primario;
+}
+
+.boton-secundario:hover {
+    -fx-background-color: rgba(47, 93, 80, 0.08);
+}
+
+/* Botón de texto (enlaces, "Crear cuenta", etc.) */
+.boton-enlace {
+    -fx-background-color: transparent;
+    -fx-text-fill: -color-primario;
+    -fx-underline: true;
+    -fx-padding: 4 6;
+}
+
+.boton-enlace:hover {
+    -fx-text-fill: -color-primario-prs;
+}
+
+/* Estado deshabilitado, aplica a todos los botones */
+.button:disabled {
+    -fx-opacity: 0.45;
+    -fx-cursor: default;
+}
