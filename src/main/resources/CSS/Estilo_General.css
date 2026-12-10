@@ -33,6 +33,11 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
 
 /* ---------- Paneles ---------- */
 
+/* Panel Trasparente para el Login */
+.panel-trasparente {
+    -fx-background-color: rgba(0, 0, 0, 0.0);
+}
+
 /* Panel principal de cada pantalla (BorderPane, VBox, etc.) */
 .panel-principal {
     -fx-background-color: -color-fondo;
@@ -142,6 +147,26 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
 
 .boton-primario:pressed {
     -fx-background-color: -color-primario-prs;
+}
+
+/* Botón para Cerrar */
+.boton-cerrar {
+    -fx-background-color: red;
+    -fx-text-fill: white;
+    -fx-border-radius: 50%;
+    -fx-background-radius: 50%;
+}
+
+.boton-cerrar:hover {
+    -fx-text-fill: black;
+}
+
+.boton-cerrar:pressed {
+   -fx-background-color: white;
+   -fx-text-fill: black;
+   -fx-border-style: solid;
+   -fx-border-width: 3px;
+   -fx-border-color: red;
 }
 
 /* Botón secundario (contorno) */

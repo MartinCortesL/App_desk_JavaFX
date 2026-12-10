@@ -4,21 +4,11 @@
 <?import javafx.scene.layout.Pane?>
 <?import javafx.scene.text.Font?>
 
-
-<Pane maxHeight="-Infinity" 
-      maxWidth="-Infinity" 
-      minHeight="-Infinity" 
-      minWidth="-Infinity" 
-      prefHeight="450.0" 
-      prefWidth="700.0" 
-      stylesheets="@../../../CSS/Estilo_General.css" 
-      xmlns="http://javafx.com/javafx/26" 
-      xmlns:fx="http://javafx.com/fxml/1"
-      fx:controller="Controller.LoginController">
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="450.0" prefWidth="700.0" styleClass="panel-trasparente" stylesheets="@../../../CSS/Estilo_General.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.LoginController">
    <children>
-      <Button fx:id="btn_Cerrar" layoutX="640.0" layoutY="14.0" mnemonicParsing="false" onAction="#cerrarVentana" styleClass="boton-primario" text="X" textAlignment="CENTER" textOverrun="CLIP">
+      <Button fx:id="btn_Cerrar" contentDisplay="CENTER" layoutX="648.0" layoutY="6.0" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="45.0" minWidth="48.0" mnemonicParsing="false" onAction="#cerrarVentana" prefHeight="45.0" prefWidth="48.0" styleClass="boton-cerrar" text="X" textAlignment="CENTER" textOverrun="CLIP">
          <font>
-            <Font name="Arial Bold" size="25.0" />
+            <Font name="Arial" size="24.0" />
          </font>
       </Button>
    </children>

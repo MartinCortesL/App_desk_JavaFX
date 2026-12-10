@@ -7,6 +7,7 @@ import javafx.scene.Scene;
 import javafx.stage.Stage;
 
 import java.io.IOException;
+import javafx.scene.paint.Color;
 import javafx.stage.StageStyle;
 
 /**
@@ -19,8 +20,11 @@ public class App extends Application {
     @Override
     public void start(Stage stage) throws IOException {
         scene = new Scene(loadFXML("login"));
+        scene.setFill(Color.TRANSPARENT);
         // Elimina la barra de título nativa
         stage.initStyle(StageStyle.UNDECORATED);
+        stage.initStyle(StageStyle.TRANSPARENT);
+        
         stage.setScene(scene);
         stage.show();
     }
