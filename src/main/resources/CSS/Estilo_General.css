@@ -11,7 +11,7 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
 /* ---------- Colores base (variables) ----------
    En JavaFX se definen en .root y se reutilizan en todo el CSS. */
 .root {
-    -color-fondo:        #eef0ea;   /* fondo general, gris salvia claro */
+    -color-fondo:        white;   /* Blanco */
     -color-superficie:   #ffffff;   /* tarjetas y paneles */
     -color-tinta:        #1e2b2a;   /* texto principal */
     -color-tinta-suave:  #5b6a67;   /* texto secundario */
@@ -38,10 +38,21 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
     -fx-background-color: rgba(0, 0, 0, 0.0);
 }
 
+.panel-fondo {
+    -fx-background-image: url("../Recursos/buho_login.png");
+    /*-fx-background-color: -color-fondo;*/
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+}
+
 /* Panel principal de cada pantalla (BorderPane, VBox, etc.) */
 .panel-principal {
     -fx-background-color: -color-fondo;
     -fx-padding: 24;
+    -fx-border-style: solid;
+    -fx-border-color: black;
+    -fx-border-width: 3px;
 }
 
 /* Tarjeta: contenedor blanco con borde sutil */
@@ -162,11 +173,11 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
 }
 
 .boton-cerrar:pressed {
-   -fx-background-color: white;
+   -fx-background-color: #C70000;
    -fx-text-fill: black;
    -fx-border-style: solid;
    -fx-border-width: 3px;
-   -fx-border-color: red;
+   -fx-border-color: #C70000;
 }
 
 /* Botón secundario (contorno) */
