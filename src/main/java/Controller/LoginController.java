@@ -7,6 +7,8 @@ package Controller;
 import java.io.IOException;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
+import javafx.scene.control.PasswordField;
+import javafx.scene.control.TextField;
 import javafx.stage.Stage;
 
 /**
@@ -16,6 +18,16 @@ import javafx.stage.Stage;
 public class LoginController {
     @FXML
     private Button btn_Cerrar;
+    @FXML
+    private Button btn_entrar;
+    @FXML
+    private Button btn_registrar;
+    @FXML
+    private Button btn_google;
+    @FXML
+    private TextField text_usuario;
+    @FXML
+    private PasswordField text_contra;
     
     @FXML
     private void cerrarVentana() {

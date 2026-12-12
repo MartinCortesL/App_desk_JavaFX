@@ -99,9 +99,10 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
 
 /* Etiqueta que acompaña a un campo de texto */
 .etiqueta-campo {
-    -fx-font-size: 13px;
+    -fx-font-size: 16px;
     -fx-font-weight: bold;
     -fx-text-fill: -color-tinta-suave;
+    -fx-background-color: white;
 }
 
 /* Mensaje de error (ej. "Contraseña incorrecta") */
@@ -119,7 +120,7 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
     -fx-border-color: -color-borde;
     -fx-border-radius: 6;
     -fx-border-width: 1;
-    -fx-padding: 9 12;
+    -fx-padding: 12;
     -fx-text-fill: -color-tinta;
     -fx-prompt-text-fill: #9aa5a2;
 }
@@ -150,6 +151,8 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
 .boton-primario {
     -fx-background-color: -color-primario;
     -fx-text-fill: white;
+    -fx-background-image: url("../Recursos/google.png") no-repeat;
+    -fx-float: right;
 }
 
 .boton-primario:hover {
