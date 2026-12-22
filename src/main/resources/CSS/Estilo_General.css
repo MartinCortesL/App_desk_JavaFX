@@ -185,14 +185,36 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
 
 /* Botón secundario (contorno) */
 .boton-secundario {
-    -fx-background-color: transparent;
-    -fx-border-color: -color-primario;
-    -fx-border-radius: 6;
-    -fx-text-fill: -color-primario;
+    -fx-background-color: #C0F7B0;
+    -fx-border-color: #2E950F;
+    -fx-border-width: 2px;
+    -fx-text-fill: black;
 }
 
 .boton-secundario:hover {
-    -fx-background-color: rgba(47, 93, 80, 0.08);
+    -fx-background-color: #2E950F;
+    -fx-text-fill: white;
+}
+
+.boton-secundario:pressed{
+    -fx-background-color: #2E950F;
+    -fx-text-fill: white;
+}
+
+/* Botón de Google */
+.boton-google{
+    -fx-background-color: white;
+    -fx-border-color: black;
+    -fx-border-width: 2px;
+    -fx-text-fill: black;
+}
+
+.boton-google:hover{
+    -fx-background-color: gray;
+}
+
+.boton-google:pressed{
+    -fx-background-color: gray;
 }
 
 /* Botón de texto (enlaces, "Crear cuenta", etc.) */
