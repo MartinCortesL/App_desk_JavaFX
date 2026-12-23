@@ -12,7 +12,8 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
    En JavaFX se definen en .root y se reutilizan en todo el CSS. */
 .root {
     -color-fondo:        white;   /* Blanco */
-    -color-superficie:   #ffffff;   /* tarjetas y paneles */
+    -color-superficie:   #C0F7B0;   /* tarjetas y paneles */
+    -color-superficie-hov: #2E950F; 
     -color-tinta:        #1e2b2a;   /* texto principal */
     -color-tinta-suave:  #5b6a67;   /* texto secundario */
     -color-borde:        #c9d1c6;
@@ -20,6 +21,8 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
     -color-primario-hov: #264d42;
     -color-primario-prs: #1c3a32;
     -color-error:        #9c3d2e;
+    
+    -gris-claro:         #F2F2F2;
 
     -fx-background-color: -color-fondo;
     -fx-font-family: "Segoe UI", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
@@ -102,7 +105,7 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
     -fx-font-size: 16px;
     -fx-font-weight: bold;
     -fx-text-fill: -color-tinta-suave;
-    -fx-background-color: white;
+    -fx-background-color: -color-fondo;
 }
 
 /* Mensaje de error (ej. "Contraseña incorrecta") */
@@ -185,36 +188,36 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
 
 /* Botón secundario (contorno) */
 .boton-secundario {
-    -fx-background-color: #C0F7B0;
-    -fx-border-color: #2E950F;
+    -fx-background-color: -color-superficie;
+    -fx-border-color: -color-superficie-hov;
     -fx-border-width: 2px;
     -fx-text-fill: black;
 }
 
 .boton-secundario:hover {
-    -fx-background-color: #2E950F;
+    -fx-background-color: -color-superficie-hov;
     -fx-text-fill: white;
 }
 
 .boton-secundario:pressed{
-    -fx-background-color: #2E950F;
+    -fx-background-color: -color-superficie;
     -fx-text-fill: white;
 }
 
 /* Botón de Google */
 .boton-google{
-    -fx-background-color: white;
+    -fx-background-color: -color-fondo;
     -fx-border-color: black;
     -fx-border-width: 2px;
     -fx-text-fill: black;
 }
 
 .boton-google:hover{
-    -fx-background-color: gray;
+    -fx-background-color: -gris-claro;
 }
 
 .boton-google:pressed{
-    -fx-background-color: gray;
+    -fx-background-color: -gris-claro;
 }
 
 /* Botón de texto (enlaces, "Crear cuenta", etc.) */

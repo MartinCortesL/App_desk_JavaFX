@@ -10,22 +10,22 @@ package Clases;
  */
 public class Usuarios {
     
-    private int id;
+    private String id;
     private String email;
     private String clave;
 
-    public Usuarios(int id, String email, String clave) {
+    public Usuarios(String id, String email, String clave) {
         this.id = id;
         this.email = email;
         this.clave = clave;
     }
 
     
-    public int getId() {
+    public String getId() {
         return id;
     }
 
-    public void setId(int id) {
+    public void setId(String id) {
         this.id = id;
     }
 
