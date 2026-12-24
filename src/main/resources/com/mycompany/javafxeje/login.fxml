@@ -27,7 +27,7 @@
                   <TextField fx:id="text_usuario" promptText="Ingrese el usuario" styleClass="text-field" />
                   <Label styleClass="etiqueta-campo" text="Contraseña" />
                   <PasswordField fx:id="text_contra" promptText="Contraseña" styleClass="text-field" />
-                  <Button fx:id="btn_entrar" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="40.0" minWidth="220.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="220.0" styleClass="boton-secundario" text="Entrar" />
+                  <Button fx:id="btn_entrar" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="40.0" minWidth="220.0" mnemonicParsing="false" onAction="#entrar" prefHeight="40.0" prefWidth="220.0" styleClass="boton-secundario" text="Entrar" />
                   <Button fx:id="btn_registrar" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="40.0" prefWidth="220.0" styleClass="boton-secundario" text="Registrar" />
                   <Button fx:id="btn_google" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="40.0" prefWidth="220.0" styleClass="boton-google" text="Entrar con Google">
                      <graphic>
